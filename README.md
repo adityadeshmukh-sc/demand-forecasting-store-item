@@ -2,7 +2,13 @@
 
 Business question: how much of each item will each store sell next quarter, and how accurately can we forecast it?
 
-Built in Python (pandas, matplotlib) in Google Colab, with AI assistance.
+## Sales patterns
+
+![Total monthly sales across all stores and items](images/monthly-sales.png)
+
+Monthly sales from the notebook's exploratory analysis (2013–2017).
+
+Built in Python (pandas, matplotlib) in Google Colab. AI assisted with the code and analysis; my independent checks have not yet been documented.
 
 ## Data
 
@@ -36,7 +42,7 @@ Safety stock = z x standard deviation of daily forecast error x square root of l
 
 ## Recommendation
 
-The seasonal model is the most balanced choice. It needs 14.5% less safety stock than the long-run average (3,918 fewer units) and is almost unbiased, so it does not systematically under-order. Same day last year needs slightly less safety stock, but it under-forecasts by about 4% because it ignores growth, which would lead to stock-outs.
+The seasonal model is the most balanced choice. It needs 14.5% less safety stock than the long-run average (3,918 fewer units) and is almost unbiased, so it does not systematically under-order. Same day last year needs slightly less safety stock, but it under-forecasts by about 4% because it ignores growth, which could increase stockout risk.
 
 ## Limitations and next steps
 
